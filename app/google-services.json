@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "138157354973",
+    "firebase_url": "https://emergency-outlet-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "emergency-outlet",
+    "storage_bucket": "emergency-outlet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138157354973:android:537ba15fff310f482cd034",
+        "android_client_info": {
+          "package_name": "com.example.emergencyoutlet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXBhEOg-uID2Zf8XAX21PP643PyvqC6Vo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
